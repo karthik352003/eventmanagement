@@ -1,0 +1,19 @@
+/* .main{
+    height: 100px;
+} */
+.footers{
+   
+    height: 50px; 
+    background-color: GREY;
+    position: relative;
+    margin-top: -50px;
+    
+}
+h1{
+    text-align: center;
+}
+.right{
+    position:relative;
+    left: 800px;
+
+}

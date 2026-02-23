@@ -1,0 +1,59 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<div class="contact">
+<div class="contact-container">
+    <h1>Contact Us</h1>
+    <p class="subtitle">We would love to plan your next event!</p>
+
+    <div class="contact-box">
+        
+        <!-- Contact Form -->
+        <div class="contact-form">
+            <form>
+                <label>Full Name</label>
+                <input type="text" placeholder="Enter your name" required>
+
+                <label>Email</label>
+                <input type="email" placeholder="Enter your email" required>
+
+                <label>Phone</label>
+                <input type="tel" placeholder="Enter your phone number">
+
+                <label>Event Type</label>
+                <select>
+                    <option>Wedding</option>
+                    <option>Birthday Party</option>
+                    <option>Corporate Event</option>
+                    <option>Concert</option>
+                    <option>Other</option>
+                </select>
+
+                <label>Message</label>
+                <textarea rows="4" placeholder="Tell us about your event"></textarea>
+
+                <button type="submit">Send Message</button>
+            </form>
+        </div>
+
+        <!-- Contact Info -->
+        <div class="contact-info">
+            <h3>Our Office</h3>
+            <p>📍 123 Event Street, City</p>
+            <p>📞 +91 98765 43210</p>
+            <p>📧 info@eventmanagement.com</p>
+
+            <h3>Working Hours</h3>
+            <p>Mon - Sat : 9:00 AM - 7:00 PM</p>
+            <p>Sunday : Closed</p>
+        </div>
+
+    </div>
+</div>
+</div>
+
+
+
+  
+{% endblock content %}
